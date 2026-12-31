@@ -7,7 +7,7 @@ This repo is the starting point for a new client project. Fork it (or use it as 
 1. Fill in the project facts: copy `templates/project-memory.md` over this section of `CLAUDE.md`.
 2. Ask Claude: "Run the project kickoff." The `project-kickoff` skill collects the inputs and runs the other skills in order.
 
-## Skills (in `.agents/skills/`; `.claude/skills` is a symlink to it)
+## Skills (in `.agents/skills/`)
 
 | Skill | Output |
 |---|---|

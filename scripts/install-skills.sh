@@ -2,7 +2,7 @@
 # Install or package the kickoff skills.
 #   ./scripts/install-skills.sh personal   -> copy to ~/.agents/skills, ~/.claude/skills and ~/.cursor/skills (all projects)
 #   ./scripts/install-skills.sh zip        -> dist/<skill>.zip for upload to claude.ai (Settings > Capabilities > Skills)
-# Inside a fork, nothing to install: Cursor reads .agents/skills/ and Claude Code reads the .claude/skills symlink.
+# Inside a fork, nothing to install: Cursor and other agents read .agents/skills/.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 SKILLS_DIR=.agents/skills
