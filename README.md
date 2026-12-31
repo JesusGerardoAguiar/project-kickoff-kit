@@ -7,7 +7,7 @@ It gives you seven agent skills, shared standards, and empty templates for each 
 ## Use it for a new project
 
 1. Click **Use this template** (or fork) and name the repo after the project.
-2. Open it in Cursor or Claude Code. The skills live in `.agents/skills/`, the open Agent Skills folder that Cursor and other agents read. `.claude/skills` is a symlink to the same folder, so Claude Code finds them too.
+2. Open it in Cursor or Claude Code. The skills live in `.agents/skills/`, the open Agent Skills folder that Cursor and other agents read.
 3. Fill in `CLAUDE.md` from `templates/project-memory.md`.
 4. Add your team's DevOps standard to [`standards/devops.md`](standards/devops.md), or skip it and let the agent estimate those tasks as assumptions.
 5. Ask: "Run the project kickoff." Give it the statement of work (SOW), the timeline and the discovery notes.
@@ -30,7 +30,6 @@ For Claude projects on claude.ai, run `bash scripts/install-skills.sh zip` and u
 
 ```
 .agents/skills/      the skills (source of truth, tool-agnostic)
-.claude/skills       symlink to .agents/skills for Claude Code
 standards/           technical writing, estimating rules, DevOps standard, C4 and ownership
 templates/           empty outputs: estimate, brief, ADR 0001 + index, actor catalog, partner reply, project memory
 docs/architecture/   ADRs (filled per project)
